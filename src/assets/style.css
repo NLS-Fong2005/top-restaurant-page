@@ -1,0 +1,19 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+footer {
+    display: grid;
+    grid-template: repeat(2, 1fr) / .1fr 1fr;
+}
+
+.logo {
+    grid-row: 1 / span 2;
+    width: 90px;
+    height: 90px;
+    border: 2px solid black;
+    border-radius: 50%;
+    align-self: center;
+}
