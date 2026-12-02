@@ -4,9 +4,32 @@
     padding: 0;
 }
 
+nav {
+    padding: 0.5vw 1vh;
+    border: 2px solid blue;
+    display: flex;
+    gap: 1vw;
+}
+
+nav > button {
+    background: none;
+    border: none;
+    font-size: larger;
+}
+
+button:hover {
+    cursor: pointer;
+}
+
 footer {
+    padding: 1vw 2vh;
+    border: 2px solid blue;
     display: grid;
     grid-template: repeat(2, 1fr) / .1fr 1fr;
+}
+
+footer > h1 {
+    align-self: flex-end;
 }
 
 .logo {
