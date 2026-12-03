@@ -56,6 +56,10 @@ button:hover {
     margin: auto;
 }
 
+.hours > h2 {
+    text-align: center;
+}
+
 .menu {
     border: 2px solid green;
 }
