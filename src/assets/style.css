@@ -1,3 +1,11 @@
+:root {
+    --autumn-auburn: #6f1d1b;
+    --autumn-tan: #bb9457;
+    --autumn-pine: #432818;
+    --autumn-brown: #99582a;
+    --autumn-beige: #ffe6a7;
+}
+
 * {
     box-sizing: border-box;
     margin: 0;
@@ -10,8 +18,8 @@ html {
 }
 
 nav {
+    background-color: var(--autumn-pine);
     padding: 0.5vw 1vh;
-    border: 2px solid blue;
     display: flex;
     gap: 1vw;
 }
@@ -20,6 +28,7 @@ nav > button {
     background: none;
     border: none;
     font-size: larger;
+    color: var(--autumn-beige);
 }
 
 button:hover {
@@ -42,10 +51,10 @@ button:hover {
 
 #content > div {
     padding: 2vw 4vh;
+    background-color: var(--autumn-tan);
 }
 
 .schedule {
-    border: 2px solid orange;
     width: 100%;
     display: flex;
     flex-flow: column wrap;
@@ -61,12 +70,37 @@ button:hover {
 }
 
 .menu {
-    border: 2px solid green;
+    display: flex;
+    flex-flow: column wrap;
+    gap: 1vh;
+}
+
+.breakfast-items,
+.lunch-items,
+.dinner-items {
+    display: grid;
+    grid-template: 1fr / repeat(4, 1fr);
+}
+
+.breakfast-items > img,
+.lunch-items > img,
+.dinner-items > img {
+    width: 250px;
+    min-height: 250px;
+}
+
+#reserve-button {
+    background-color: var(--autumn-auburn);
+    color: var(--autumn-beige);
+    padding: 20px;
+    border: 0;
+    border-radius: 9999px;
 }
 
 footer {
+    background-color: var(--autumn-pine);
+    color: var(--autumn-beige);
     padding: 1vw 2vh;
-    border: 2px solid blue;
     display: grid;
     grid-template: repeat(2, 1fr) / .1fr 1fr;
 }
@@ -76,6 +110,7 @@ footer > h1 {
 }
 
 .logo {
+    background-color: white;
     grid-row: 1 / span 2;
     width: 90px;
     height: 90px;
