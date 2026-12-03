@@ -42,7 +42,7 @@ button:hover {
 #content {
     display: grid;
     width: 100%;
-    grid-template: repeat(2, 1fr) / repeat(2, 1fr);
+    grid-template: repeat(2, auto) / repeat(2, 1fr);
 }
 
 #content > img {
@@ -83,6 +83,7 @@ button:hover {
 .lunch-items,
 .dinner-items {
     display: grid;
+    gap: 0;
     grid-template: 1fr / repeat(4, 1fr);
 }
 
@@ -91,6 +92,7 @@ button:hover {
 .dinner-items > img {
     width: 250px;
     height: 250px;
+    object-fit: cover;
 }
 
 #reserve-button {
