@@ -1,4 +1,7 @@
+@import url('https://fonts.googleapis.com/css2?family=Chewy&display=swap');
+
 :root {
+    --website-font: Chewy;
     --autumn-auburn: #6f1d1b;
     --autumn-tan: #bb9457;
     --autumn-pine: #432818;
@@ -10,6 +13,7 @@
     box-sizing: border-box;
     margin: 0;
     padding: 0;
+    font-family: Chewy, 'Times New Roman', Times, serif;
 }
 
 html {
@@ -86,7 +90,7 @@ button:hover {
 .lunch-items > img,
 .dinner-items > img {
     width: 250px;
-    min-height: 250px;
+    height: 250px;
 }
 
 #reserve-button {
