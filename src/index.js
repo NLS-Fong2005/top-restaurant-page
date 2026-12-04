@@ -14,6 +14,7 @@ import supKambingImageSource from "./assets/img/sub-kambing.jpg"
 import ipohChickenSoupImageSource from "./assets/img/ipoh-chicken-soup.jpg"
 import honeyLemonTeaImageSource from "./assets/img/honey-lemon-tea.jpg"
 import cocaColaImageSource from "./assets/img/coca-cola.webp"
+import kelisaAboutImageSource from "./assets/img/kelisa-about.jpg"
 
 class Index {
   constructor(contentDiv) {
@@ -142,11 +143,21 @@ class Index {
   }
 
   loadHomePage() {
+    this.homePageContent.innerHTML = "";
     this.setHomePageImage();
     this.setMenu();
     this.setScehdule();
   }
+
+  loadAboutPage() {
+    this.homePageContent.innerHTML = "";
+    aboutPage.setAbout();
+
+    const imageNode = document.createElement("img");
+    imageNode.src = kelisaAboutImageSource;
+    imageNode.classList.add("about-kelisa");
+    this.homePageContent.appendChild(imageNode);
+  }
 }
 
 var index = new Index(document.getElementById("content"));
-// index.loadHomePage();
