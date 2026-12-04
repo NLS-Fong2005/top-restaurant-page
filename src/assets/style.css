@@ -21,6 +21,12 @@ html {
     height: 100%;
 }
 
+body {
+    display: flex;
+    flex-flow: column;
+    height: 100vh;
+}
+
 nav {
     background-color: var(--autumn-pine);
     padding: 0.5vw 1vh;
@@ -43,6 +49,7 @@ button:hover {
     display: grid;
     width: 100%;
     grid-template: repeat(2, auto) / repeat(2, 1fr);
+    flex: 1;
 }
 
 #content > img {
@@ -123,4 +130,18 @@ footer > h1 {
     border: 2px solid black;
     border-radius: 50%;
     align-self: center;
+}
+
+/* About Section */
+#content > .about-kelisa {
+    grid-column: 2;
+    height: 100%;
+    grid-row: 1 / span 2;
+}
+
+.about-div {
+    grid-row: 1 / span 2;
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: center;
 }

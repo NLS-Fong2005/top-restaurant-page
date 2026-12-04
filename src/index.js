@@ -1,4 +1,6 @@
 import "./assets/style.css"
+import { aboutPage } from "./modules/about-content.js"
+
 import homePageImageSource from "./assets/img/kelisa.jpg"
 import kayaToastImageSource from "./assets/img/kaya-toast-and-eggs.webp"
 import rotiCanaiImageSource from "./assets/img/roti-canai.jpg"
@@ -14,8 +16,8 @@ import honeyLemonTeaImageSource from "./assets/img/honey-lemon-tea.jpg"
 import cocaColaImageSource from "./assets/img/coca-cola.webp"
 
 class Index {
-  constructor() {
-    this.homePageContent = document.getElementById("content");
+  constructor(contentDiv) {
+    this.homePageContent = contentDiv;
   }
 
   setHomePageImage() {
@@ -146,5 +148,5 @@ class Index {
   }
 }
 
-var index = new Index();
-index.loadHomePage();
+var index = new Index(document.getElementById("content"));
+// index.loadHomePage();
