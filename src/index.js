@@ -19,6 +19,15 @@ import kelisaAboutImageSource from "./assets/img/kelisa-about.jpg"
 class Index {
   constructor(contentDiv) {
     this.homePageContent = contentDiv;
+    this.pageTab = "home";
+  }
+
+  navigateToTab(tab) {
+    if (tab === "home") {
+      this.loadHomePage();
+    } else {
+      this.loadAboutPage();
+    }
   }
 
   setHomePageImage() {
@@ -161,3 +170,6 @@ class Index {
 }
 
 var index = new Index(document.getElementById("content"));
+index.loadHomePage();
+document.querySelector(".home-tab").addEventListener("click", () => index.navigateToTab("home"));
+document.querySelector(".about-tab").addEventListener("click", () => index.navigateToTab("about"));
